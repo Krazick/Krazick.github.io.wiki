@@ -12,8 +12,8 @@ The one required field to enter is the 'Client User Name'. This is used as the P
 Once at least a single character is entered in the Client User Name field, the OK button is enabled.
 If the name provided is Invalid, the OK Button is disabled. Valid Names begin with a letter (A-Z), followed by a mixtures of zero or more letters and digits and underscores. There are also a set of reserved words (start with Company Names, Company Abbreviations, or 'Bank') to prevent confusion during game play.
 
-The Quit Button presents a dialog to confirm you wish to Quit.
+The **Quit** Button presents a dialog to confirm you wish to Quit.
 
-The Disconnect Button is enabled if you are connected to a Network Game Server and wish to drop out of the Game.
+The **Disconnect** Button is enabled if you are connected to a Network Game Server and wish to drop out of the Game.
 
 Once a Valid name is entered, and the OK button is clicked, the 'Enter Player Information' Frame is presented.
