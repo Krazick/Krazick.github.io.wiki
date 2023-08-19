@@ -1,4 +1,4 @@
-Welcome to the Krazick.github.io wiki
+Welcome to the Krazick.github.io wiki.
 
 This is the Game Engine Initial View.
 
