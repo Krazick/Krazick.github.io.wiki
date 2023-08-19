@@ -1,4 +1,4 @@
-Welcome to the Krazick.github.io wiki!
+Welcome to the Krazick.github.io wiki
 
 This is the Game Engine Initial View.
 
@@ -14,6 +14,6 @@ If the name provided is Invalid, the OK Button is disabled. Valid Names begin wi
 
 The **Quit** Button presents a dialog to confirm you wish to Quit.
 
-The **Disconnect** Button is enabled if you are connected to a Network Game Server and wish to drop out of the Game.
+The **DISCONNECT** Button is enabled if you are connected to a Network Game Server and wish to drop out of the Game.
 
 Once a Valid name is entered, and the OK button is clicked, the 'Enter Player Information' Frame is presented.
